@@ -9,4 +9,5 @@ Welcome to the Cate wiki!
 下载地址: []()https://nodejs.org/en/download/
 
 2. 安装typescript
+
 ' > npm install -g typescript '
