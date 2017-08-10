@@ -28,11 +28,10 @@ Welcome to the Cate wiki!
 6. 以上软件都安装好后,打开creator新建一个ts的项目([具体方法](http://www.cocos.com/docs/creator/scripting/typescript.html))
 配置脚本编辑器,打开偏好设置-数据编辑-外部脚本编辑器.使用vscode作为脚本开发的IDE.creator内置也有自己的ide,不过没什么优化的,打开一个helloworld都要好几秒,不要用它.
 
-7.配置工作流,打开菜单栏-开发者-vscode工作流,把更新vscode智能提示数据,安装vscode扩展插件,添加typyscript项目配置,添加chrome debug配置这些东西都加上.双击项目工程Script下的任一脚本就会打开vscode了.选择vscode的调试选项卡(第四个),点击设置小图标,会出现Creator Debug:Luanch Chroeme.选择插件选项卡(第五个),检查是否安装Debugger for Chrome插件,没有的话在应用商店中搜索安装插件.F5调试就可以运行了,可以进行断点,查看堆栈等vs中常用的功能,极大地方便开发.
+7. 配置工作流,打开菜单栏-开发者-vscode工作流,把更新vscode智能提示数据,安装vscode扩展插件,添加typyscript项目配置,添加chrome debug配置这些东西都加上.双击项目工程Script下的任一脚本就会打开vscode了.选择vscode的调试选项卡(第四个),点击设置小图标,会出现Creator Debug:Luanch Chroeme.选择插件选项卡(第五个),检查是否安装Debugger for Chrome插件,没有的话在应用商店中搜索安装插件.F5调试就可以运行了,可以进行断点,查看堆栈等vs中常用的功能,极大地方便开发.
 
-8*vscode推荐插件安装(非必须),:
+8. *vscode推荐插件安装(非必须),:
 vscode-icons(文件图标优化)
-
 TypeScript Importer
 
 
