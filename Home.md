@@ -10,4 +10,4 @@ Welcome to the Cate wiki!
 
 2. 安装typescript
 
-' > npm install -g typescript '
+'' > npm install -g typescript '''
