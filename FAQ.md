@@ -14,4 +14,4 @@
 
  * cocos官网上没有ts的demo怎么办(认真版)？
 
- > creator的ts与js编写上并没有泾渭分明.可以参考http://www.cocos.com/docs/creator/scripting/typescript.html上的特性,从丰富的js的项目入手进行对比,学习和改造.可参考的js项目https://github.com/lear315/Adc
+ > creator的ts与js编写上并没有泾渭分明.可以先看看[]()http://www.cocos.com/docs/creator/scripting/typescript.html上ts写法的特性,从丰富的js的项目入手进行对比,学习和改造.可参考的js项目[]()https://github.com/lear315/Adc
