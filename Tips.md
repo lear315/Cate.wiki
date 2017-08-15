@@ -8,3 +8,16 @@
   "files.exclude": {
         "**/*.meta": true} 
 ```
+
+ * VsCode加注释说明
+
+ > 先/，然后shift + **
+
+```    
+    /**
+     * 
+     * @param 
+     */
+```
+
+
