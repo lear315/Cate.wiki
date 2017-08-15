@@ -9,7 +9,7 @@
         "**/*.meta": true} 
 ```
 
- * VsCode加注释说明
+ * VsCode加注释说明,会自动把参数提出来
 
  > 先/，然后shift + **
 
