@@ -8,6 +8,10 @@
 
  > 科学上网,或者用cnpm(淘宝nmp镜像)
 
+ * git进行版本控制的时候,所有的.meta都出现改变？
+
+ > 修改.git/config在core属性下添加autocrlf = false, safecrlf = false
+
  * cocos官网上没有ts的demo怎么办？
 
  > 对呀,没有啊.靠你写了.
