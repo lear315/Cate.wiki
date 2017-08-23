@@ -24,4 +24,7 @@
 
  >```cc.director.setDisplayStats(false);```
 
+ * 代码创建控件
+
+
 
