@@ -20,4 +20,8 @@
      */
 ```
 
+ * Creator关闭FPS调试面板
+
+ >```cc.director.setDisplayStats(false);```
+
 
