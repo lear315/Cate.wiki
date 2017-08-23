@@ -26,5 +26,12 @@
 
  * 代码创建控件
 
+ >
+    先创建逻辑节点Node,然后添加组件
+ ```
+    var node = new cc.Node("theText");
+    var label = node.addComponent(cc.Label);
+ ```
+
 
 
