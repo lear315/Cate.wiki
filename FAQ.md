@@ -19,3 +19,7 @@
  * vscode调试时显示 配置的类型“chrome”不受支持
 
  > 安装vscode插件 Debugger for Chrome
+
+ * win10下npm安裝不上tslint怎么办
+
+ > 使用全局安装 npm install tslint -g
