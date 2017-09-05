@@ -23,7 +23,7 @@ Welcome to the Cate wiki!
 
     下载地址: []()https://code.visualstudio.com/
 
-5. 安装或者更新到Chrome最新版本,强调,重要.低版本在vscode调试的时候可能会出现莫名其妙的问题.要统一规避掉
+5. vscode安装插件Debugger for Chrome
 
 6. 以上软件都安装好后,打开creator新建一个ts的项目([具体方法](http://www.cocos.com/docs/creator/scripting/typescript.html))
 配置脚本编辑器,打开偏好设置-数据编辑-外部脚本编辑器.使用vscode作为脚本开发的IDE.creator内置也有自己的ide,不过没什么优化的,打开一个helloworld都要好几秒,不要用它.
