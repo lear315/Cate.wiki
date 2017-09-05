@@ -32,5 +32,19 @@
     var label = node.addComponent(cc.Label);
  ```
 
+ * 搜索忽略配置
+
+ ```
+      "search.exclude": {
+        "**/node_modules": true,
+        "**/bower_components": true,
+        "build/": true,
+        "temp/*.*": true,
+        "**/library/*.*": true,
+        "**/*.anim": true
+    }
+ ```
+
+
 
 
