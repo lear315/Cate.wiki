@@ -15,3 +15,7 @@
  * creator打开项目时提示Compile error: Cannot require 'xxxxxx-xxx-xxxxxxx-xxxxx'，module not found怎么办
 
  > 这是creator抽风了，去把项目下的temp/x.x.x/scripts-compile-cache文件夹里的东西删掉，重新打开项目
+
+ * vscode调试时显示 配置的类型“chrome”不受支持
+
+ > 安装vscode插件 Debugger for Chrome
