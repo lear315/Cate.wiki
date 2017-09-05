@@ -12,10 +12,6 @@
 
  > 修改.git/config在core属性下添加autocrlf = false, safecrlf = false
 
- * cocos官网上没有ts的demo怎么办？
+ * creator打开项目时提示Compile error: Cannot require 'xxxxxx-xxx-xxxxxxx-xxxxx'，module not found怎么办
 
- > 对呀,没有啊.靠你写了.
-
- * cocos官网上没有ts的demo怎么办(认真版)？
-
- > creator的ts与js编写上并没有泾渭分明.可以先看看[链接](http://www.cocos.com/docs/creator/scripting/typescript.html)上ts写法的特性,从丰富的js的项目入手进行对比,学习和改造.可参考的js项目[链接](https://github.com/lear315/Adc)
+ > 这是creator抽风了，去把项目下的temp/x.x.x/scripts-compile-cache文件夹里的东西删掉，重新打开项目
